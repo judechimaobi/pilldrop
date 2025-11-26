@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "802861773803",
+    "project_id": "pill-drop-186c0",
+    "storage_bucket": "pill-drop-186c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:802861773803:android:4e03b536e2239a5a8fdfae",
+        "android_client_info": {
+          "package_name": "com.kulvix.pilldrop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnUC_huxSv9oK9RWLdnsoA6Pfu22KsMLU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

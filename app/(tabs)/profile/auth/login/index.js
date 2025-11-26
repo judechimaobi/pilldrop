@@ -1,0 +1,32 @@
+// screens/LoginScreen.js
+import React from 'react';
+import { SafeAreaView } from "react-native";
+import { Stack } from "expo-router";
+import { COLORS, SIZES, FONT } from '../../../../../constants';
+import { LoginScreen } from '../../../../../components';
+
+const Login = ({ navigation }) => { 
+    return (
+        <SafeAreaView style={{ flex: 1, backgroundColor: COLORS.lightWhite }}>
+					<Stack.Screen
+						options={{
+							headerStyle: { backgroundColor: COLORS.lightWhite },
+              headerShown: false,
+							headerShadowVisible: false,
+							// headerRight: ({ color, size }) => (
+							// 	<Ionicons name="settings-outline" size={SIZES.xLarge} color={COLORS.white} />
+							// ),
+							headerTitle: "",
+							headerTitleAlign: "center",
+							headerTitleStyle: { fontFamily: FONT.bold, fontSize: SIZES.medium, color: COLORS.white },
+						}}
+					/>
+
+					<LoginScreen />
+
+      </SafeAreaView>
+
+    );
+};
+
+export default Login;
